@@ -1,0 +1,235 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>AnaPanel</class>
+<widget class="QWidget" name="AnaPanel">
+<property name="geometry"><rect><x>0</x><y>0</y><width>1050</width><height>740</height></rect></property>
+<layout class="QVBoxLayout" name="anaPanelLayout">
+<item>
+<layout class="QHBoxLayout" name="hosGeldinLayout">
+<item>
+<widget class="QLabel" name="labelHosGeldin">
+<property name="text"><string>Hoş geldiniz! Turnuva özeti</string></property>
+</widget>
+</item>
+<item>
+<spacer name="spacer"><property name="orientation"><enum>Qt::Horizontal</enum></property><property name="sizeHint" stdset="0"><size><width>20</width><height>20</height></size></property></spacer>
+</item>
+<item>
+<widget class="QLabel" name="labelTarih">
+<property name="text"><string></string></property>
+</widget>
+</item>
+</layout>
+</item>
+<item>
+<layout class="QHBoxLayout" name="kartlarLayout">
+<item>
+<widget class="QFrame" name="frameKartOyuncu">
+<property name="minimumHeight"><number>96</number></property>
+<layout class="QVBoxLayout" name="layout_labelKartOyuncu">
+<item>
+<widget class="QLabel" name="labelBaslikOyuncu">
+<property name="text"><string>Oyuncu</string></property>
+<property name="styleSheet"><string>color:#64748B; font-size:9pt;</string></property>
+</widget>
+</item>
+<item>
+<widget class="QLabel" name="labelKartOyuncu">
+<property name="text"><string>0</string></property>
+<property name="alignment"><set>Qt::AlignLeft|Qt::AlignVCenter</set></property>
+</widget>
+</item>
+</layout>
+</widget>
+</item>
+<item>
+<widget class="QFrame" name="frameKartTurnuva">
+<property name="minimumHeight"><number>96</number></property>
+<layout class="QVBoxLayout" name="layout_labelKartTurnuva">
+<item>
+<widget class="QLabel" name="labelBaslikTurnuva">
+<property name="text"><string>Turnuva</string></property>
+<property name="styleSheet"><string>color:#64748B; font-size:9pt;</string></property>
+</widget>
+</item>
+<item>
+<widget class="QLabel" name="labelKartTurnuva">
+<property name="text"><string>0</string></property>
+<property name="alignment"><set>Qt::AlignLeft|Qt::AlignVCenter</set></property>
+</widget>
+</item>
+</layout>
+</widget>
+</item>
+<item>
+<widget class="QFrame" name="frameKartMac">
+<property name="minimumHeight"><number>96</number></property>
+<layout class="QVBoxLayout" name="layout_labelKartMac">
+<item>
+<widget class="QLabel" name="labelBaslikMac">
+<property name="text"><string>Mac</string></property>
+<property name="styleSheet"><string>color:#64748B; font-size:9pt;</string></property>
+</widget>
+</item>
+<item>
+<widget class="QLabel" name="labelKartMac">
+<property name="text"><string>0</string></property>
+<property name="alignment"><set>Qt::AlignLeft|Qt::AlignVCenter</set></property>
+</widget>
+</item>
+</layout>
+</widget>
+</item>
+<item>
+<widget class="QFrame" name="frameKartTur">
+<property name="minimumHeight"><number>96</number></property>
+<layout class="QVBoxLayout" name="layout_labelKartTur">
+<item>
+<widget class="QLabel" name="labelBaslikTur">
+<property name="text"><string>Tur</string></property>
+<property name="styleSheet"><string>color:#64748B; font-size:9pt;</string></property>
+</widget>
+</item>
+<item>
+<widget class="QLabel" name="labelKartTur">
+<property name="text"><string>0</string></property>
+<property name="alignment"><set>Qt::AlignLeft|Qt::AlignVCenter</set></property>
+</widget>
+</item>
+</layout>
+</widget>
+</item>
+</layout>
+</item>
+<item>
+<layout class="QHBoxLayout" name="ozetlerLayout">
+<item>
+<widget class="QGroupBox" name="groupAktifTurnuva">
+<property name="title"><string>Aktif Turnuva Özeti</string></property>
+<layout class="QVBoxLayout" name="solGroupLayout">
+<item>
+<layout class="QFormLayout" name="ozetForm">
+<item row="0" column="0">
+<widget class="QLabel" name="lblTA1">
+<property name="text"><string>Turnuva:</string></property>
+</widget>
+</item>
+<item row="0" column="1">
+<widget class="QLabel" name="labelAktifTurnuva">
+<property name="text"><string>-</string></property>
+</widget>
+</item>
+<item row="1" column="0">
+<widget class="QLabel" name="lblTA2">
+<property name="text"><string>Durum:</string></property>
+</widget>
+</item>
+<item row="1" column="1">
+<widget class="QLabel" name="labelTurnuvaDurum">
+<property name="text"><string>-</string></property>
+</widget>
+</item>
+<item row="2" column="0">
+<widget class="QLabel" name="lblTA3">
+<property name="text"><string>Turlar:</string></property>
+</widget>
+</item>
+<item row="2" column="1">
+<widget class="QLabel" name="labelTurBilgisi">
+<property name="text"><string>-</string></property>
+</widget>
+</item>
+<item row="3" column="0">
+<widget class="QLabel" name="lblTA4">
+<property name="text"><string>Aktif oyuncu:</string></property>
+</widget>
+</item>
+<item row="3" column="1">
+<widget class="QLabel" name="labelKatilimciSayisi">
+<property name="text"><string>0</string></property>
+</widget>
+</item>
+<item row="4" column="0">
+<widget class="QLabel" name="lblTA5">
+<property name="text"><string>Son tur:</string></property>
+</widget>
+</item>
+<item row="4" column="1">
+<widget class="QLabel" name="labelSonTurDurumu">
+<property name="text"><string>-</string></property>
+</widget>
+</item>
+</layout>
+</item>
+<item>
+<widget class="QPushButton" name="btnHizliEslestir">
+<property name="text"><string>⚡  Sonraki Turu Eşleştir</string></property>
+</widget>
+</item>
+<item>
+<spacer name="spacer"><property name="orientation"><enum>Qt::Vertical</enum></property><property name="sizeHint" stdset="0"><size><width>20</width><height>20</height></size></property></spacer>
+</item>
+</layout>
+</widget>
+</item>
+<item>
+<widget class="QGroupBox" name="groupSonMaclar">
+<property name="title"><string>Son Oynanan / Planlanan Eşleşmeler</string></property>
+<layout class="QVBoxLayout" name="sagGroupLayout">
+<item>
+<widget class="QTableWidget" name="tableWidgetSonMaclar">
+<property name="columnCount"><number>6</number></property>
+<property name="alternatingRowColors"><bool>true</bool></property>
+<property name="editTriggers"><enum>QAbstractItemView::NoEditTriggers</enum></property>
+<property name="selectionBehavior"><enum>QAbstractItemView::SelectRows</enum></property>
+<property name="showGrid"><bool>true</bool></property>
+<attribute name="horizontalHeaderStretchLastSection"><bool>false</bool></attribute>
+<attribute name="verticalHeaderVisible"><bool>false</bool></attribute>
+<column><property name="text"><string>Tur</string></property></column>
+<column><property name="text"><string>Masa</string></property></column>
+<column><property name="text"><string>Oyuncu 1</string></property></column>
+<column><property name="text"><string>Oyuncu 2</string></property></column>
+<column><property name="text"><string>Skor</string></property></column>
+<column><property name="text"><string>Durum</string></property></column>
+</widget>
+</item>
+</layout>
+</widget>
+</item>
+</layout>
+</item>
+<item>
+<widget class="QGroupBox" name="groupHizli">
+<property name="title"><string>Hızlı İşlemler</string></property>
+<layout class="QHBoxLayout" name="hizliLayout">
+<item>
+<widget class="QPushButton" name="btnHizliOyuncu">
+<property name="text"><string>＋ Yeni Oyuncu</string></property>
+</widget>
+</item>
+<item>
+<widget class="QPushButton" name="btnHizliTurnuva">
+<property name="text"><string>🏆 Turnuva Yönetimi</string></property>
+</widget>
+</item>
+<item>
+<widget class="QPushButton" name="btnHizliRapor">
+<property name="text"><string>📊 Puan Durumu</string></property>
+</widget>
+</item>
+<item>
+<widget class="QPushButton" name="btnOrnekVeri">
+<property name="text"><string>📦 Örnek Veri Yükle</string></property>
+</widget>
+</item>
+<item>
+<spacer name="spacer"><property name="orientation"><enum>Qt::Horizontal</enum></property><property name="sizeHint" stdset="0"><size><width>20</width><height>20</height></size></property></spacer>
+</item>
+</layout>
+</widget>
+</item>
+</layout>
+</widget>
+ <resources/>
+ <connections/>
+</ui>

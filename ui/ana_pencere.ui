@@ -1,0 +1,167 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>AnaPencere</class>
+<widget class="QMainWindow" name="AnaPencere">
+<property name="geometry"><rect><x>0</x><y>0</y><width>1320</width><height>840</height></rect></property>
+<property name="windowTitle"><string>Kulüp Turnuva Eşleştirme Sistemi</string></property>
+<property name="styleSheet"><string>QMainWindow, QWidget#centralwidget, QWidget {
+    background: #F1F5F9; color: #1E293B;
+    font-family: &quot;Segoe UI&quot;; font-size: 10pt;
+}
+QLabel { color: #334155; background: transparent; }
+QLabel#labelUstBaslik { color: #FFFFFF; font-size: 16pt; font-weight: bold; }
+QLabel#labelBaglantiDurumu { color: #BFDBFE; font-size: 9pt; }
+QLabel#labelHosGeldin { color: #0F172A; font-size: 15pt; font-weight: bold; }
+QLabel#labelKartOyuncu, QLabel#labelKartTurnuva, QLabel#labelKartMac, QLabel#labelKartTur {
+    color: #1D4ED8; font-size: 24pt; font-weight: bold;
+}
+QFrame#frameUst { background: #142B49; border: none; }
+QFrame#frameMenu { background: #1E3A5F; border: none; }
+QFrame#frameKartOyuncu, QFrame#frameKartTurnuva, QFrame#frameKartMac, QFrame#frameKartTur {
+    background: #FFFFFF; border: 1px solid #CBD5E1; border-radius: 10px;
+}
+QGroupBox {
+    background: #FFFFFF; border: 1px solid #CBD5E1; border-radius: 10px;
+    margin-top: 14px; padding: 14px 10px 10px 10px; font-weight: 600; color: #142B49;
+}
+QGroupBox::title { subcontrol-origin: margin; left: 14px; padding: 0 6px; }
+QLineEdit, QComboBox, QSpinBox, QDateEdit, QTextEdit, QPlainTextEdit {
+    background: #F8FAFC; border: 1px solid #CBD5E1;
+    border-radius: 7px; padding: 7px; color: #0F172A;
+}
+QLineEdit:focus, QComboBox:focus, QSpinBox:focus, QDateEdit:focus { border: 2px solid #3B82F6; }
+QPushButton {
+    background: #2563EB; color: white; border: none;
+    border-radius: 8px; padding: 9px 13px; font-weight: 600;
+}
+QPushButton:hover { background: #1D4ED8; }
+QPushButton:pressed { background: #1E40AF; }
+QPushButton:disabled { background: #94A3B8; color: #E2E8F0; }
+QPushButton#frameMenu &gt; QPushButton, QPushButton#btnAnaPanel, QPushButton#btnOyuncular,
+QPushButton#btnTurnuvalar, QPushButton#btnRaporlar, QPushButton#btnAyarlar {
+    background: transparent; text-align: left; padding: 12px 16px; font-size: 11pt;
+}
+QPushButton#btnAnaPanel:hover, QPushButton#btnOyuncular:hover, QPushButton#btnTurnuvalar:hover,
+QPushButton#btnRaporlar:hover, QPushButton#btnAyarlar:hover { background: #2C5282; }
+QPushButton#btnOyuncuKaydet, QPushButton#btnTurnuvaEkle, QPushButton#btnTurUret,
+QPushButton#btnAyarKaydet, QPushButton#btnFiltrele { background: #059669; }
+QPushButton#btnOyuncuKaydet:hover, QPushButton#btnTurnuvaEkle:hover, QPushButton#btnTurUret:hover,
+QPushButton#btnAyarKaydet:hover, QPushButton#btnFiltrele:hover { background: #047857; }
+QPushButton#btnOyuncuSil, QPushButton#btnTurnuvaSil, QPushButton#btnTurTemizle,
+QPushButton#btnMacSil, QPushButton#btnTemizleVeriler { background: #DC2626; }
+QPushButton#btnOyuncuSil:hover, QPushButton#btnTurnuvaSil:hover, QPushButton#btnTurTemizle:hover,
+QPushButton#btnMacSil:hover, QPushButton#btnTemizleVeriler:hover { background: #B91C1C; }
+QPushButton#btnOyuncuTemizle, QPushButton#btnFiltreTemizle, QPushButton#btnOrnekVeri {
+    background: #D97706;
+}
+QPushButton#btnOyuncuTemizle:hover, QPushButton#btnFiltreTemizle:hover, QPushButton#btnOrnekVeri:hover {
+    background: #B45309;
+}
+QPushButton#btnOyuncuGuncelle, QPushButton#btnTurnuvaDuzenle, QPushButton#btnSonucGir,
+QPushButton#btnRaporla { background: #7C3AED; }
+QPushButton#btnOyuncuGuncelle:hover, QPushButton#btnTurnuvaDuzenle:hover,
+QPushButton#btnSonucGir:hover, QPushButton#btnRaporla:hover { background: #6D28D9; }
+QTableWidget, QListWidget, QTextBrowser {
+    background: white; alternate-background-color: #F8FAFC;
+    border: 1px solid #CBD5E1; gridline-color: #E2E8F0;
+    selection-background-color: #DBEAFE; selection-color: #1E40AF;
+    border-radius: 8px;
+}
+QHeaderView::section { background: #142B49; color: white; border: none; padding: 8px; font-weight: 600; }
+QTabWidget::pane { background: white; border: 1px solid #CBD5E1; border-radius: 8px; }
+QTabBar::tab { background: #E2E8F0; color: #475569; padding: 9px 16px; border-top-left-radius: 7px; border-top-right-radius: 7px; }
+QTabBar::tab:selected { background: #2563EB; color: white; }
+QStatusBar { background: #E2E8F0; color: #334155; }
+</string></property>
+<widget class="QWidget" name="centralwidget">
+
+<layout class="QVBoxLayout" name="anaLayout">
+<item>
+<widget class="QFrame" name="frameUst">
+<property name="minimumHeight"><number>66</number></property>
+<property name="maximumHeight"><number>66</number></property>
+<layout class="QHBoxLayout" name="ustLayout">
+<item>
+<widget class="QLabel" name="labelUstBaslik">
+<property name="text"><string>🏆  Kulüp Turnuva Eşleştirme Sistemi</string></property>
+</widget>
+</item>
+<item>
+<spacer name="spacer"><property name="orientation"><enum>Qt::Horizontal</enum></property><property name="sizeHint" stdset="0"><size><width>20</width><height>20</height></size></property></spacer>
+</item>
+<item>
+<widget class="QLabel" name="labelBaglantiDurumu">
+<property name="text"><string>MongoDB: bağlanıyor...</string></property>
+</widget>
+</item>
+</layout>
+</widget>
+</item>
+<item>
+<layout class="QHBoxLayout" name="govdeLayout">
+<item>
+<widget class="QFrame" name="frameMenu">
+<property name="minimumWidth"><number>235</number></property>
+<property name="maximumWidth"><number>235</number></property>
+<layout class="QVBoxLayout" name="menuLayout">
+<item>
+<widget class="QLabel" name="labelMenuBaslik">
+<property name="text"><string>KULÜP TURNUVA SİSTEMİ</string></property>
+<property name="styleSheet"><string>color:#BFDBFE; font-size:9pt; font-weight:bold; padding:10px;</string></property>
+</widget>
+</item>
+<item>
+<widget class="QPushButton" name="btnAnaPanel">
+<property name="text"><string>  🏠  Ana Panel</string></property>
+</widget>
+</item>
+<item>
+<widget class="QPushButton" name="btnOyuncular">
+<property name="text"><string>  ♟  Oyuncu Yönetimi</string></property>
+</widget>
+</item>
+<item>
+<widget class="QPushButton" name="btnTurnuvalar">
+<property name="text"><string>  🏆  Turnuva &amp; Eşleştirme</string></property>
+</widget>
+</item>
+<item>
+<widget class="QPushButton" name="btnRaporlar">
+<property name="text"><string>  📊  Puan Durumu &amp; Rapor</string></property>
+</widget>
+</item>
+<item>
+<widget class="QPushButton" name="btnAyarlar">
+<property name="text"><string>  ⚙  Ayarlar &amp; Dışa Aktarma</string></property>
+</widget>
+</item>
+<item>
+<spacer name="spacer"><property name="orientation"><enum>Qt::Vertical</enum></property><property name="sizeHint" stdset="0"><size><width>20</width><height>20</height></size></property></spacer>
+</item>
+<item>
+<widget class="QLabel" name="labelMenuAlt">
+<property name="text"><string>Kütahya Dumlupınar Üniv.
+Görsel Programlama
+2026-2027 Güz</string></property>
+<property name="styleSheet"><string>color:#93C5FD; font-size:9pt; padding:10px;</string></property>
+</widget>
+</item>
+</layout>
+</widget>
+</item>
+<item>
+<widget class="QStackedWidget" name="stackedWidget">
+
+</widget>
+</item>
+</layout>
+</item>
+</layout>
+</widget>
+<widget class="QStatusBar" name="statusbar">
+
+</widget>
+</widget>
+ <resources/>
+ <connections/>
+</ui>

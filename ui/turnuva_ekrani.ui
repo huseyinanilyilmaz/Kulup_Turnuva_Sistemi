@@ -1,0 +1,183 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>TurnuvaEkrani</class>
+<widget class="QWidget" name="TurnuvaEkrani">
+<property name="geometry"><rect><x>0</x><y>0</y><width>1050</width><height>740</height></rect></property>
+<layout class="QVBoxLayout" name="turnuvaAnaLayout">
+<item>
+<widget class="QGroupBox" name="groupTurnuvaSecim">
+<property name="title"><string>Turnuva Seçimi</string></property>
+<layout class="QHBoxLayout" name="turnuvaUst">
+<item>
+<widget class="QLabel" name="lblTurnuvaSec">
+<property name="text"><string>Turnuva:</string></property>
+</widget>
+</item>
+<item>
+<widget class="QComboBox" name="comboBoxTurnuva">
+
+</widget>
+</item>
+<item>
+<widget class="QPushButton" name="btnTurnuvaEkle">
+<property name="text"><string>＋ Yeni Turnuva</string></property>
+</widget>
+</item>
+<item>
+<widget class="QPushButton" name="btnTurnuvaDuzenle">
+<property name="text"><string>✎ Düzenle</string></property>
+</widget>
+</item>
+<item>
+<widget class="QPushButton" name="btnTurnuvaSil">
+<property name="text"><string>🗑 Sil</string></property>
+</widget>
+</item>
+</layout>
+</widget>
+</item>
+<item>
+<widget class="QGroupBox" name="groupTurnuvaBilgi">
+<property name="title"><string>Turnuva Durumu</string></property>
+<layout class="QVBoxLayout" name="turnuvaBilgiLayout">
+<item>
+<layout class="QHBoxLayout" name="bilgiLayout">
+<item>
+<widget class="QLabel" name="labelTurnuvaBilgi">
+<property name="text"><string>Turnuva seçilmedi.</string></property>
+</widget>
+</item>
+<item>
+<spacer name="spacer"><property name="orientation"><enum>Qt::Horizontal</enum></property><property name="sizeHint" stdset="0"><size><width>20</width><height>20</height></size></property></spacer>
+</item>
+<item>
+<widget class="QLabel" name="lblTurSayisi">
+<property name="text"><string>Tur:</string></property>
+</widget>
+</item>
+<item>
+<widget class="QLabel" name="labelTurSayisi">
+<property name="text"><string>-</string></property>
+</widget>
+</item>
+<item>
+<widget class="QLabel" name="lblAktifOyuncu">
+<property name="text"><string>Aktif oyuncu:</string></property>
+</widget>
+</item>
+<item>
+<widget class="QLabel" name="labelAktifOyuncu">
+<property name="text"><string>0</string></property>
+</widget>
+</item>
+<item>
+<widget class="QLabel" name="lblTamamlananMac">
+<property name="text"><string>Tamamlanan maç:</string></property>
+</widget>
+</item>
+<item>
+<widget class="QLabel" name="labelTamamlananMac">
+<property name="text"><string>0</string></property>
+</widget>
+</item>
+</layout>
+</item>
+<item>
+<widget class="QLabel" name="labelEslestirmeUyari">
+<property name="text"><string></string></property>
+</widget>
+</item>
+</layout>
+</widget>
+</item>
+<item>
+<widget class="QGroupBox" name="groupTur">
+<property name="title"><string>Tur ve Akıllı Eşleştirme</string></property>
+<layout class="QHBoxLayout" name="turKontrolleri">
+<item>
+<widget class="QLabel" name="lblTurNo">
+<property name="text"><string>Tur No:</string></property>
+</widget>
+</item>
+<item>
+<widget class="QSpinBox" name="spinBoxTurNo">
+<property name="minimum"><number>1</number></property>
+<property name="maximum"><number>20</number></property>
+<property name="value"><number>1</number></property>
+</widget>
+</item>
+<item>
+<widget class="QLabel" name="lblYontem">
+<property name="text"><string>Eşleştirme ölçütü:</string></property>
+</widget>
+</item>
+<item>
+<widget class="QComboBox" name="comboBoxYontem">
+<item><property name="text"><string>Puan</string></property></item>
+<item><property name="text"><string>Seviye</string></property></item>
+<item><property name="text"><string>Rastgele</string></property></item>
+</widget>
+</item>
+<item>
+<widget class="QPushButton" name="btnTurUret">
+<property name="text"><string>⚡ Akıllı Eşleştirme Yap</string></property>
+</widget>
+</item>
+<item>
+<widget class="QPushButton" name="btnTurTemizle">
+<property name="text"><string>Tur Eşleşmelerini Sil</string></property>
+</widget>
+</item>
+<item>
+<widget class="QPushButton" name="btnSonucGir">
+<property name="text"><string>✎ Sonuç Gir</string></property>
+</widget>
+</item>
+<item>
+<widget class="QPushButton" name="btnMacSil">
+<property name="text"><string>🗑 Maç Sil</string></property>
+</widget>
+</item>
+</layout>
+</widget>
+</item>
+<item>
+<widget class="QGroupBox" name="groupEslesmeler">
+<property name="title"><string>Eşleşmeler / Tur Görünümü</string></property>
+<layout class="QVBoxLayout" name="eslesmeLayout">
+<item>
+<layout class="QHBoxLayout" name="eslesmeAlt">
+<item>
+<widget class="QTableWidget" name="tableWidgetEslestirmeler">
+<property name="columnCount"><number>7</number></property>
+<property name="alternatingRowColors"><bool>true</bool></property>
+<property name="editTriggers"><enum>QAbstractItemView::NoEditTriggers</enum></property>
+<property name="selectionBehavior"><enum>QAbstractItemView::SelectRows</enum></property>
+<property name="showGrid"><bool>true</bool></property>
+<attribute name="horizontalHeaderStretchLastSection"><bool>false</bool></attribute>
+<attribute name="verticalHeaderVisible"><bool>false</bool></attribute>
+<column><property name="text"><string>Tur</string></property></column>
+<column><property name="text"><string>Masa</string></property></column>
+<column><property name="text"><string>Oyuncu 1</string></property></column>
+<column><property name="text"><string>Oyuncu 2</string></property></column>
+<column><property name="text"><string>Skor</string></property></column>
+<column><property name="text"><string>Durum</string></property></column>
+<column><property name="text"><string>Tarih</string></property></column>
+</widget>
+</item>
+<item>
+<widget class="QListWidget" name="listWidgetTurGorunumu">
+<property name="minimumWidth"><number>250</number></property>
+<property name="maximumWidth"><number>310</number></property>
+</widget>
+</item>
+</layout>
+</item>
+</layout>
+</widget>
+</item>
+</layout>
+</widget>
+ <resources/>
+ <connections/>
+</ui>

@@ -1,0 +1,4 @@
+PyQt5==5.15.11
+pymongo>=4.6,<5
+matplotlib>=3.7
+numpy>=1.21

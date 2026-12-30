@@ -1,0 +1,5 @@
+{
+  "mongo_uri": "mongodb://localhost:27017/",
+  "veritabani_adi": "kulup_turnuva_db",
+  "baglanti_zamani_ms": 3000
+}

@@ -1,0 +1,211 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>OyuncuEkrani</class>
+<widget class="QWidget" name="OyuncuEkrani">
+<property name="geometry"><rect><x>0</x><y>0</y><width>1050</width><height>740</height></rect></property>
+<layout class="QVBoxLayout" name="oyuncuAnaLayout">
+<item>
+<layout class="QHBoxLayout" name="oyuncuGovde">
+<item>
+<widget class="QGroupBox" name="groupOyuncuForm">
+<property name="title"><string>Oyuncu Kayıt Formu</string></property>
+<layout class="QVBoxLayout" name="formSutun">
+<item>
+<layout class="QFormLayout" name="oyuncuForm">
+<item row="0" column="0">
+<widget class="QLabel" name="lblAd">
+<property name="text"><string>Ad Soyad *:</string></property>
+</widget>
+</item>
+<item row="0" column="1">
+<widget class="QLineEdit" name="lineEditAdSoyad">
+<property name="placeholderText"><string>Örn. Deniz Aksoy</string></property>
+</widget>
+</item>
+<item row="1" column="0">
+<widget class="QLabel" name="lblUye">
+<property name="text"><string>Üye No *:</string></property>
+</widget>
+</item>
+<item row="1" column="1">
+<widget class="QLineEdit" name="lineEditUyeNo">
+<property name="placeholderText"><string>Örn. KLP-101</string></property>
+</widget>
+</item>
+<item row="2" column="0">
+<widget class="QLabel" name="lblKulup">
+<property name="text"><string>Kulüp:</string></property>
+</widget>
+</item>
+<item row="2" column="1">
+<widget class="QComboBox" name="comboBoxKulup">
+<property name="editable"><bool>true</bool></property>
+<item><property name="text"><string>Kütahya Satranç</string></property></item>
+<item><property name="text"><string>Dumlupınar Kulübü</string></property></item>
+<item><property name="text"><string>Tavşanlı Oyun Kulübü</string></property></item>
+</widget>
+</item>
+<item row="3" column="0">
+<widget class="QLabel" name="lblSeviye">
+<property name="text"><string>Seviye (0-3000):</string></property>
+</widget>
+</item>
+<item row="3" column="1">
+<widget class="QSpinBox" name="spinBoxSeviye">
+<property name="minimum"><number>0</number></property>
+<property name="maximum"><number>3000</number></property>
+<property name="value"><number>1200</number></property>
+</widget>
+</item>
+<item row="4" column="0">
+<widget class="QLabel" name="lblDurum">
+<property name="text"><string>Durum:</string></property>
+</widget>
+</item>
+<item row="4" column="1">
+<widget class="QComboBox" name="comboBoxDurum">
+<item><property name="text"><string>Aktif</string></property></item>
+<item><property name="text"><string>Pasif</string></property></item>
+</widget>
+</item>
+<item row="5" column="0">
+<widget class="QLabel" name="lblTel">
+<property name="text"><string>Telefon:</string></property>
+</widget>
+</item>
+<item row="5" column="1">
+<widget class="QLineEdit" name="lineEditTelefon">
+<property name="placeholderText"><string>İsteğe bağlı</string></property>
+</widget>
+</item>
+</layout>
+</item>
+<item>
+<layout class="QHBoxLayout" name="oyuncuButonlar">
+<item>
+<widget class="QPushButton" name="btnOyuncuKaydet">
+<property name="text"><string>＋ Kaydet</string></property>
+</widget>
+</item>
+<item>
+<widget class="QPushButton" name="btnOyuncuGuncelle">
+<property name="text"><string>✎ Güncelle</string></property>
+</widget>
+</item>
+</layout>
+</item>
+<item>
+<layout class="QHBoxLayout" name="oyuncuButonlar2">
+<item>
+<widget class="QPushButton" name="btnOyuncuSil">
+<property name="text"><string>🗑 Sil</string></property>
+</widget>
+</item>
+<item>
+<widget class="QPushButton" name="btnOyuncuTemizle">
+<property name="text"><string>↺ Temizle</string></property>
+</widget>
+</item>
+</layout>
+</item>
+<item>
+<spacer name="spacer"><property name="orientation"><enum>Qt::Vertical</enum></property><property name="sizeHint" stdset="0"><size><width>20</width><height>20</height></size></property></spacer>
+</item>
+</layout>
+</widget>
+</item>
+<item>
+<widget class="QGroupBox" name="groupOyuncuListe">
+<property name="title"><string>Oyuncu Listesi ve Çok Ölçütlü Arama</string></property>
+<layout class="QVBoxLayout" name="listeSutun">
+<item>
+<layout class="QHBoxLayout" name="filtreLayout">
+<item>
+<widget class="QLineEdit" name="lineEditArama">
+<property name="placeholderText"><string>Ad veya üye no ara...</string></property>
+</widget>
+</item>
+<item>
+<widget class="QComboBox" name="comboBoxKulupFiltre">
+<item><property name="text"><string>Tümü</string></property></item>
+</widget>
+</item>
+<item>
+<widget class="QComboBox" name="comboBoxDurumFiltre">
+<item><property name="text"><string>Tümü</string></property></item>
+<item><property name="text"><string>Aktif</string></property></item>
+<item><property name="text"><string>Pasif</string></property></item>
+</widget>
+</item>
+<item>
+<widget class="QLabel" name="lblMinSeviye">
+<property name="text"><string>Min. seviye:</string></property>
+</widget>
+</item>
+<item>
+<widget class="QSpinBox" name="spinBoxMinSeviye">
+<property name="minimum"><number>0</number></property>
+<property name="maximum"><number>3000</number></property>
+<property name="value"><number>0</number></property>
+</widget>
+</item>
+<item>
+<widget class="QPushButton" name="btnFiltrele">
+<property name="text"><string>🔍 Filtrele</string></property>
+</widget>
+</item>
+<item>
+<widget class="QPushButton" name="btnFiltreTemizle">
+<property name="text"><string>Temizle</string></property>
+</widget>
+</item>
+</layout>
+</item>
+<item>
+<layout class="QHBoxLayout" name="tabloUst">
+<item>
+<widget class="QLabel" name="labelFiltreSonuc">
+<property name="text"><string>0 kayıt</string></property>
+</widget>
+</item>
+<item>
+<spacer name="spacer"><property name="orientation"><enum>Qt::Horizontal</enum></property><property name="sizeHint" stdset="0"><size><width>20</width><height>20</height></size></property></spacer>
+</item>
+<item>
+<widget class="QPushButton" name="btnOyuncuCSV">
+<property name="text"><string>⬇ Listeyi CSV Aktar</string></property>
+</widget>
+</item>
+</layout>
+</item>
+<item>
+<widget class="QTableWidget" name="tableWidgetOyuncular">
+<property name="columnCount"><number>10</number></property>
+<property name="alternatingRowColors"><bool>true</bool></property>
+<property name="editTriggers"><enum>QAbstractItemView::NoEditTriggers</enum></property>
+<property name="selectionBehavior"><enum>QAbstractItemView::SelectRows</enum></property>
+<property name="showGrid"><bool>true</bool></property>
+<attribute name="horizontalHeaderStretchLastSection"><bool>false</bool></attribute>
+<attribute name="verticalHeaderVisible"><bool>false</bool></attribute>
+<column><property name="text"><string>Üye No</string></property></column>
+<column><property name="text"><string>Ad Soyad</string></property></column>
+<column><property name="text"><string>Kulüp</string></property></column>
+<column><property name="text"><string>Seviye</string></property></column>
+<column><property name="text"><string>Durum</string></property></column>
+<column><property name="text"><string>Kayıt</string></property></column>
+<column><property name="text"><string>G</string></property></column>
+<column><property name="text"><string>B</string></property></column>
+<column><property name="text"><string>M</string></property></column>
+<column><property name="text"><string>Puan</string></property></column>
+</widget>
+</item>
+</layout>
+</widget>
+</item>
+</layout>
+</item>
+</layout>
+</widget>
+ <resources/>
+ <connections/>
+</ui>

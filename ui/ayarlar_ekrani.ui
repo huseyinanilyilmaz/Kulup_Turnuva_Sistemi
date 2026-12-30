@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>AyarlarEkrani</class>
+<widget class="QWidget" name="AyarlarEkrani">
+<property name="geometry"><rect><x>0</x><y>0</y><width>1050</width><height>740</height></rect></property>
+<layout class="QVBoxLayout" name="ayarlarAnaLayout">
+<item>
+<widget class="QGroupBox" name="groupBaglanti">
+<property name="title"><string>MongoDB Bağlantı Ayarları</string></property>
+<layout class="QVBoxLayout" name="baglantiLayout">
+<item>
+<layout class="QFormLayout" name="baglantiForm">
+<item row="0" column="0">
+<widget class="QLabel" name="lblURI">
+<property name="text"><string>MongoDB URI:</string></property>
+</widget>
+</item>
+<item row="0" column="1">
+<widget class="QLineEdit" name="lineEditMongoURI">
+<property name="placeholderText"><string>mongodb://localhost:27017/</string></property>
+</widget>
+</item>
+<item row="1" column="0">
+<widget class="QLabel" name="lblDB">
+<property name="text"><string>Veritabanı adı:</string></property>
+</widget>
+</item>
+<item row="1" column="1">
+<widget class="QLineEdit" name="lineEditDBAdi">
+<property name="placeholderText"><string>kulup_turnuva_db</string></property>
+</widget>
+</item>
+</layout>
+</item>
+<item>
+<layout class="QHBoxLayout" name="baglantiButonlar">
+<item>
+<widget class="QPushButton" name="btnAyarKaydet">
+<property name="text"><string>💾 Ayarları Kaydet ve Bağlan</string></property>
+</widget>
+</item>
+<item>
+<widget class="QPushButton" name="btnBaglantiTest">
+<property name="text"><string>🔌 Bağlantıyı Test Et</string></property>
+</widget>
+</item>
+<item>
+<spacer name="spacer"><property name="orientation"><enum>Qt::Horizontal</enum></property><property name="sizeHint" stdset="0"><size><width>20</width><height>20</height></size></property></spacer>
+</item>
+</layout>
+</item>
+<item>
+<widget class="QLabel" name="labelBaglantiMesaj">
+<property name="text"><string>Bağlantı durumu: -</string></property>
+</widget>
+</item>
+</layout>
+</widget>
+</item>
+<item>
+<widget class="QGroupBox" name="groupBakim">
+<property name="title"><string>Örnek Veri ve Bakım</string></property>
+<layout class="QHBoxLayout" name="bakimLayout">
+<item>
+<widget class="QPushButton" name="btnOrnekVeri">
+<property name="text"><string>📦 Örnek Veri Yükle</string></property>
+</widget>
+</item>
+<item>
+<widget class="QPushButton" name="btnTemizleVeriler">
+<property name="text"><string>🗑 Tüm Verileri Temizle</string></property>
+</widget>
+</item>
+<item>
+<widget class="QPushButton" name="btnYedekCSV">
+<property name="text"><string>⬇ Puan Tablosu CSV</string></property>
+</widget>
+</item>
+</layout>
+</widget>
+</item>
+<item>
+<widget class="QGroupBox" name="groupBilgi">
+<property name="title"><string>Kurallar, Kurulum ve Kütüphaneler</string></property>
+<layout class="QVBoxLayout" name="bilgiLayout">
+<item>
+<widget class="QTextBrowser" name="textBrowserBilgi">
+<property name="html"><string>&lt;b&gt;PUAN VE EŞLEŞTIRME KURALLARI&lt;/b&gt;&lt;br&gt;&lt;br&gt;• Galibiyet: 3 puan, Beraberlik: 1 puan, Mağlubiyet: 0 puan, Bay: 1 puan.&lt;br&gt;• Sıralama: Puan → Averaj → Galibiyet → Seviye → Ad Soyad.&lt;br&gt;• Akıllı eşleştirme motoru, puan ve seviye farkı küçük olan oyuncuları eşleştirir; daha önce karşılaşan çiftlere yüksek ceza uygular (tekrar eşleşmesini önler).&lt;br&gt;• Tek sayıda aktif oyuncu varsa en alt sıradaki ve daha önce bay almayan oyuncuya &#x27;Bay&#x27; verilir.&lt;br&gt;&lt;br&gt;&lt;b&gt;MONGODB KURULUMU&lt;/b&gt;&lt;br&gt;&lt;br&gt;1. MongoDB Community Server&#x27;ı kurun ve mongod servisini başlatın (varsayılan port 27017).&lt;br&gt;2. Ayarlar ekranından URI ve veritabanı adını düzenleyip &#x27;Ayarları Kaydet ve Bağlan&#x27;a basın.&lt;br&gt;3. &#x27;Örnek Veri Yükle&#x27; ile sentetik örnek oyuncular ve turnuva oluşturun.&lt;br&gt;&lt;br&gt;&lt;b&gt;KULLANILAN KÜTÜPHANELER&lt;/b&gt;&lt;br&gt;PyQt5, pymongo, matplotlib, numpy (harici API kullanılmaz; tüm veriler yerel MongoDB&#x27;de saklanır).</string></property>
+</widget>
+</item>
+</layout>
+</widget>
+</item>
+</layout>
+</widget>
+ <resources/>
+ <connections/>
+</ui>

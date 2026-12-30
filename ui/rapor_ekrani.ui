@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>RaporEkrani</class>
+<widget class="QWidget" name="RaporEkrani">
+<property name="geometry"><rect><x>0</x><y>0</y><width>1050</width><height>740</height></rect></property>
+<layout class="QVBoxLayout" name="raporAnaLayout">
+<item>
+<widget class="QGroupBox" name="groupRaporUst">
+<property name="title"><string>Rapor Filtreleri ve Dışa Aktarma</string></property>
+<layout class="QHBoxLayout" name="raporUst">
+<item>
+<widget class="QLabel" name="lblRaporTurnuva">
+<property name="text"><string>Turnuva:</string></property>
+</widget>
+</item>
+<item>
+<widget class="QComboBox" name="comboBoxRaporTurnuva">
+
+</widget>
+</item>
+<item>
+<widget class="QPushButton" name="btnRaporla">
+<property name="text"><string>🔄 Raporu Yenile</string></property>
+</widget>
+</item>
+<item>
+<widget class="QPushButton" name="btnPuanCSV">
+<property name="text"><string>⬇ Puan Tablosu CSV</string></property>
+</widget>
+</item>
+<item>
+<widget class="QPushButton" name="btnMacCSV">
+<property name="text"><string>⬇ Fikstür CSV</string></property>
+</widget>
+</item>
+</layout>
+</widget>
+</item>
+<item>
+<widget class="QGroupBox" name="groupRaporIcerik">
+<property name="title"><string>Puan Durumu ve İstatistik Grafikleri</string></property>
+<layout class="QHBoxLayout" name="raporAlt">
+<item>
+<widget class="QTableWidget" name="tableWidgetPuanDurumu">
+<property name="columnCount"><number>9</number></property>
+<property name="alternatingRowColors"><bool>true</bool></property>
+<property name="editTriggers"><enum>QAbstractItemView::NoEditTriggers</enum></property>
+<property name="selectionBehavior"><enum>QAbstractItemView::SelectRows</enum></property>
+<attribute name="verticalHeaderVisible"><bool>false</bool></attribute>
+<column><property name="text"><string>Sıra</string></property></column>
+<column><property name="text"><string>Oyuncu</string></property></column>
+<column><property name="text"><string>Kulüp</string></property></column>
+<column><property name="text"><string>O</string></property></column>
+<column><property name="text"><string>G</string></property></column>
+<column><property name="text"><string>B</string></property></column>
+<column><property name="text"><string>M</string></property></column>
+<column><property name="text"><string>Puan</string></property></column>
+<column><property name="text"><string>Averaj</string></property></column>
+</widget>
+</item>
+<item>
+<widget class="QTabWidget" name="tabWidgetGrafikler">
+
+<widget class="QWidget" name="tabGrafikPuan">
+
+<layout class="QVBoxLayout" name="layGrafikPuan">
+<item>
+<widget class="QWidget" name="widgetGrafikPuan">
+
+</widget>
+</item>
+</layout>
+</widget>
+<widget class="QWidget" name="tabGrafikSonuc">
+
+<layout class="QVBoxLayout" name="layGrafikSonuc">
+<item>
+<widget class="QWidget" name="widgetGrafikSonuc">
+
+</widget>
+</item>
+</layout>
+</widget>
+<widget class="QWidget" name="tabGrafikTur">
+
+<layout class="QVBoxLayout" name="layGrafikTur">
+<item>
+<widget class="QWidget" name="widgetGrafikTur">
+
+</widget>
+</item>
+</layout>
+</widget>
+</widget>
+</item>
+</layout>
+</widget>
+</item>
+<item>
+<widget class="QLabel" name="labelRaporOzet">
+<property name="text"><string>Özet: -</string></property>
+</widget>
+</item>
+</layout>
+</widget>
+ <resources/>
+ <connections/>
+</ui>
